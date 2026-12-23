@@ -1,0 +1,17 @@
+id = "arquivos"
+version = "1.0.0"
+api_version = 5
+name = { en = "Files", pt_BR = "Arquivos", es = "Archivos", ru = "Файлы", de = "Dateien", zh_CN = "文件" }
+icon = "folder-open"
+
+[run]
+runtime = "system"
+entry = "arquivos"
+
+[app]
+label = "@app.name"
+subtitle = "@app.subtitle"
+icon = "folder-open"
+
+[permissions]
+files = true
